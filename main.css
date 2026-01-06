@@ -59,10 +59,6 @@ ul {
 }
 
 @media screen and (max-width: 1200px) {
-    body {
-        font-size: 18px;
-    }
-
     header,
     footer,
     .main {
